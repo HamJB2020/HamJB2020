@@ -52,16 +52,13 @@ My flagship product, **JB Launcher**, is a cross-platform desktop suite (Tauri 2
 
 **Founder & CEO — JB Software** · [getjbsoftware.com](https://getjbsoftware.com)
 
-| Account | What lives there |
-|---|---|
-| [TechJBSoftware](https://github.com/TechJBSoftware) | The products: JB Launcher and the tools I ship |
-| [GetJBSoftware](https://github.com/GetJBSoftware) | The company website and the public face of JB Software |
+The company lives in one place: **[@getjbsoftware](https://github.com/getjbsoftware)** — the products I ship, such as [JB Launcher](https://github.com/getjbsoftware/JBLauncher), and the [website](https://github.com/getjbsoftware/website) that delivers them.
 
-This profile is the person behind both: my own projects, experiments and contributions.
+This profile is me: personal projects, experiments and contributions.
 
 ## Selected work
 
-### [JB Launcher](https://github.com/TechJBSoftware/JBLauncher) — desktop productivity suite
+### [JB Launcher](https://github.com/getjbsoftware/JBLauncher) — desktop productivity suite
 
 `TypeScript` `React` `Tauri 2` `Rust` `Tailwind CSS`
 
@@ -69,7 +66,7 @@ This profile is the person behind both: my own projects, experiments and contrib
 - Built the full stack myself: React/TypeScript interface, Tauri (Rust) native layer, local file-system operations and packaging for distribution.
 - Ships image conversion, EXIF metadata removal, archive extraction and audio/video conversion with a minimalist interface and no cloud dependency.
 
-→ [Source](https://github.com/TechJBSoftware/JBLauncher) · [Download](https://www.getjbsoftware.com/es/downloads)
+→ [Source](https://github.com/getjbsoftware/JBLauncher) · [Download](https://www.getjbsoftware.com/es/downloads)
 
 ### AvantStore — e-commerce platform · *Avantelite*
 
