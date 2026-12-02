@@ -15,13 +15,13 @@ My flagship product, **JB Launcher**, is a cross-platform desktop suite (Tauri 2
 
 ## Open to
 
-| | |
-|---|---|
-| **Role** | Full-Stack Developer · Software Engineer · IT Systems Technician |
-| **Commitment** | 5 hours per day, on-site or fully remote |
-| **Locations** | Switzerland · United States · Mainland Spain (remote) · Melilla (on-site) |
-| **Languages** | Spanish (native) · Arabic (native) · English (C1) |
-| **Driving licence** | Category B |
+**Role** — Full-Stack Developer · Software Engineer · IT Systems Technician
+
+**Commitment** — 5 hours per day, on-site or fully remote
+
+**Locations** — Switzerland · United States · Mainland Spain (remote) · Melilla (on-site)
+
+**Languages** — Spanish (native) · Arabic (native) · English (C1) · Driving licence B
 
 ## Tech stack
 
