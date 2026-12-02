@@ -48,6 +48,17 @@ My flagship product, **JB Launcher**, is a cross-platform desktop suite (Tauri 2
 ![Linux](https://img.shields.io/badge/Linux_server-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows_deployment-0078D4?style=flat-square&logo=windows&logoColor=white)
 
+## Where I work
+
+**Founder & CEO — JB Software** · [getjbsoftware.com](https://getjbsoftware.com)
+
+| Account | What lives there |
+|---|---|
+| [TechJBSoftware](https://github.com/TechJBSoftware) | The products: JB Launcher and the tools I ship |
+| [GetJBSoftware](https://github.com/GetJBSoftware) | The company website and the public face of JB Software |
+
+This profile is the person behind both: my own projects, experiments and contributions.
+
 ## Selected work
 
 ### [JB Launcher](https://github.com/TechJBSoftware/JBLauncher) — desktop productivity suite
