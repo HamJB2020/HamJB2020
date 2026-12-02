@@ -68,17 +68,21 @@ My flagship product, **JB Launcher**, is a cross-platform desktop suite (Tauri 2
 - Implemented inventory management: product catalogue creation, real-time stock tracking and dynamic promotional offers.
 - Delivered on-site enterprise software installation, configuration and performance tuning alongside the platform.
 
-### [TrashGo](https://github.com/HamJB2020/TrashGo) — web application
+### [TrashGo](https://github.com/HamJB2020/TrashGo) — waste collection platform
 
-`JavaScript` · [Live demo](https://trash-go-ashy.vercel.app)
+`React` `Express` `MongoDB` `JWT`
 
-Published web app with a working production deployment on Vercel — from implementation through release.
+- Full-stack marketplace where customers schedule a pickup, pay online and a rider collects it.
+- Role-based dashboards, 16 waste categories, mapping, notifications, incidents, rescheduling and an audit trail.
+
+→ [Source](https://github.com/HamJB2020/TrashGo) · [Live demo](https://trash-go-ashy.vercel.app)
 
 ### [FriendBot](https://github.com/HamJB2020/FriendBot) — Discord bot
 
-`TypeScript` · Apache-2.0
+`TypeScript` `discord.js` `Prisma` `Gemini` · Apache-2.0
 
-Conversational bot built in TypeScript with persistent context, designed so replies feel human rather than templated. My first TypeScript service, kept public and licensed.
+- Companion bot with per-user persistence and an AI layer behind a provider abstraction, so the model can be swapped without touching the bot.
+- Manager-based architecture with dynamically loaded slash commands and documented modules.
 
 ### Multiplayer infrastructure — high-concurrency servers
 
