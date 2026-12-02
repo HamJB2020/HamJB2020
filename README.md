@@ -75,14 +75,14 @@ My flagship product, **JB Launcher**, is a cross-platform desktop suite (Tauri 2
 - Full-stack marketplace where customers schedule a pickup, pay online and a rider collects it.
 - Role-based dashboards, 16 waste categories, mapping, notifications, incidents, rescheduling and an audit trail.
 
-→ [Source](https://github.com/HamJB2020/TrashGo) · [Live demo](https://trash-go-ashy.vercel.app)
+→ [Source](https://github.com/HamJB2020/TrashGo)
 
-### [FriendBot](https://github.com/HamJB2020/FriendBot) — Discord bot
+### [FriendBot](https://github.com/HamJB2020/FriendBot) — Discord bot *(experimental, on hold)*
 
 `TypeScript` `discord.js` `Prisma` `Gemini` · Apache-2.0
 
 - Companion bot with per-user persistence and an AI layer behind a provider abstraction, so the model can be swapped without touching the bot.
-- Manager-based architecture with dynamically loaded slash commands and documented modules.
+- Paused deliberately: the experience needs a locally hosted model, so it stays as a documented reference for the architecture rather than a half-working product.
 
 ### Multiplayer infrastructure — high-concurrency servers
 
